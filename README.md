@@ -1,16 +1,29 @@
-# VoiceDine AI
+# VoiceDine AI — Landing Page
 
-AI-powered voice ordering for modern restaurants.
+Premium one-page marketing site for **VoiceDine AI**.
 
-## Landing page
-
-The official marketing site lives in [`website/`](./website).
+## Quick start
 
 ```bash
 cd website
-cp .env.example .env   # set your Streamlit demo + social links
+cp .env.example .env
 npm install
 npm run dev
 ```
 
-Product source: [github.com/Maulikkkk/VoiceDine-AI](https://github.com/Maulikkkk/VoiceDine-AI)
+## Configure links
+
+```bash
+VITE_DEMO_URL=https://voicedine-ai.streamlit.app/
+VITE_GITHUB_URL=https://github.com/Maulikkkk/VoiceDine-AI
+VITE_LINKEDIN_URL=https://www.linkedin.com/in/maulikg29/
+VITE_EMAIL=maulik.g29@gmail.com
+```
+
+## Scripts
+
+| Command           | Description            |
+|-------------------|------------------------|
+| `npm run dev`     | Local development      |
+| `npm run build`   | Production build       |
+| `npm run preview` | Preview production build |
